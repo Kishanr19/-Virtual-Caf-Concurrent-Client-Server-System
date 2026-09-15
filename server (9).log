@@ -1,0 +1,6 @@
+Barista Server running...
+[2024-12-04 17:49:56] New client connected: Leo
+[2024-12-04 17:50:01] Processing: 1 tea for Leo
+[2024-12-04 17:50:31] Ready: 1 tea for Leo
+[2024-12-04 17:50:31] Order completed for Leo (1 tea). Please collect!
+[2024-12-04 17:50:44] Order collected by Leo

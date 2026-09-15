@@ -1,0 +1,18 @@
+Pelican Server running...
+[2024-12-05 00:08:05] New client connected: Mo
+[2024-12-05 00:08:09] order received for Mo: 1 tea
+[2024-12-05 00:08:09] Processing: 1 tea for Mo
+[2024-12-05 00:08:39] Ready: 1 tea for Mo
+[2024-12-05 00:08:39] Order completed for Mo (1 tea). Please collect!
+[2024-12-05 00:23:43] New client connected: Rally
+[2024-12-05 00:23:47] order received for Rally: 1 tea
+[2024-12-05 00:23:47] Processing: 1 tea for Rally
+[2024-12-05 00:24:17] Ready: 1 tea for Rally
+[2024-12-05 00:24:17] Order completed for Rally (1 tea). Please collect!
+[2024-12-05 14:49:37] New client connected: Elias
+[2024-12-05 14:58:01] New client connected: Rivs
+[2024-12-05 14:58:03] order received for Rivs: 1 tea
+[2024-12-05 14:58:03] Processing: 1 tea for Rivs
+[2024-12-05 14:58:33] Ready: 1 tea for Rivs
+[2024-12-05 14:58:33] Order completed for Rivs (1 tea). Please collect!
+[2024-12-05 15:04:33] Client disconnected: Rivs
